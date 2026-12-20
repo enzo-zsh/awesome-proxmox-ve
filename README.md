@@ -34,6 +34,7 @@ A nice collection of cool things related to Proxmox VE such like awesome tools, 
 * [PECU (Proxmox Enhanced Configuration Utility)](https://pecu.tools/)
 * [PVE-mods)](https://github.com/Meliox/PVE-mods)
 * [Proxmox Stuff)](https://github.com/DerDanilo/proxmox-stuff)
+* [Light Suite 4 Proxmox VE](https://github.com/AMN001/light-suite-4-proxmox-ve)
 
 ## Monitoring
 *Keep an eye on the health, metrics, and performance of your infrastructure.*
